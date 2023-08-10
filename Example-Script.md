@@ -1,3 +1,5 @@
+# template.sh
+
 ```
 #!/bin/bash
 
@@ -51,4 +53,9 @@ ensure_permissions ${out_paths[@]}
 # end
 # ------------------------------------------------------------------------------
 print_footer
+```
+
+# usage
+```
+bash template.sh --study <study> --sub <sub> --ses <ses>
 ```
