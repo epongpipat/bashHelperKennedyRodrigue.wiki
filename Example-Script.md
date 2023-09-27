@@ -47,11 +47,13 @@ check_in_paths ${in_paths[@]}
 # main
 # ------------------------------------------------------------------------------
 # insert code here
-ensure_permissions ${out_paths[@]}
+# cmd="example_function -i ${in_paths[file1]} -o ${out_paths[file1]}
+# eval_cmd -c ${cmd} -o ${out_paths[file1]} --overwrite ${overwrite} --print ${print}
 
 # ------------------------------------------------------------------------------
 # end
 # ------------------------------------------------------------------------------
+ensure_permissions ${out_paths[@]}
 print_footer
 ```
 
