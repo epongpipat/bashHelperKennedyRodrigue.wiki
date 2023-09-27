@@ -48,7 +48,7 @@ check_in_paths ${in_paths[@]}
 # ------------------------------------------------------------------------------
 # insert code here
 # cmd="example_function -i ${in_paths[file1]} -o ${out_paths[file1]}
-# eval_cmd -c ${cmd} -o ${out_paths[file1]} --overwrite ${overwrite} --print ${print}
+# eval_cmd -c "${cmd}" -o ${out_paths[file1]} --overwrite ${overwrite} --print ${print}
 
 # ------------------------------------------------------------------------------
 # end
