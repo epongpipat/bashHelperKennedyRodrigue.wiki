@@ -1,13 +1,10 @@
-
-# `flex_wrapper`
-
 Function that loops over a set of scripts and set of ids.
 
 You have to create a scripts text file and an IDs text file.
 
-## Example
+# Example
 
-### `code/scripts.txt`
+## `code/scripts.txt`
 ```
 pipeline-1/step-1.sh
 pipeline-1/step-2.sh
@@ -17,7 +14,7 @@ pipeline-2/step-2.sh
 
 A new line for each script
 
-### `code/ids.csv`
+## `code/ids.csv`
 ```
 study,sub,ses
 ds001,001,01
@@ -30,7 +27,7 @@ ds001,003,02
 
 A new for each ID
 
-### usage
+## usage
 
 You can run all of the scripts for each subject
 ```
