@@ -4,7 +4,9 @@ You will need to have a scripts text file and an IDs text file.
 
 # Example
 
-## `/path/to/code/scripts.txt`
+## 1. Create scripts text file
+
+`/path/to/code/scripts.txt`:
 ```
 /path/to/pipeline-1/step-1.sh
 /path/to/pipeline-1/step-2.sh
@@ -12,9 +14,11 @@ You will need to have a scripts text file and an IDs text file.
 /path/to/pipeline-2/step-2.sh
 ```
 
-A new line for each script
+Note: One line for each script
 
-## `/path/to/code/ids.csv`
+## 2. Create an IDs csv file
+
+`/path/to/code/ids.csv`:
 ```
 study,sub,ses
 ds001,001,01
@@ -25,9 +29,9 @@ ds001,003,01
 ds001,003,02
 ```
 
-A new for each ID
+Note: One line for each ID. Note that is is flexible and can work with any columns
 
-## usage
+## Usage
 
 You can run all of the scripts for each subject
 ```
@@ -42,5 +46,5 @@ flex_wrapper --in-scripts /path/to/code/scripts.txt --in-ids /path/to/code/ids.c
 
 You can also use parallel engines
 ```
-flex_wrapper --in-scripts code/scripts.txt --in-ids code/ids.csv --scripts-idx all --ids-idx all --pe slurm
+flex_wrapper --in-scripts /path/to/code/scripts.txt --in-ids /path/to/code/ids.csv --scripts-idx all --ids-idx all --pe slurm
 ```
