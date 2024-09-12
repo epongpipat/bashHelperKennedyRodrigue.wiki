@@ -1,8 +1,10 @@
 An interactive command line function that wraps over `flex_wrapper`
 
-Type and enter `flex_uber`
+# Usage
 
-Follow and answer the prompts. Please read the options carefully as they are likely to change. 
+1. Type and enter `flex_uber`
+
+2. Follow and answer the prompts. (Note: Please read the options carefully as they are likely to change.)
 
 # Add a pipeline to `flex_uber`
 
