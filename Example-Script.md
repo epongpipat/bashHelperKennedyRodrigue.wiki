@@ -19,8 +19,8 @@ source bashHelperKennedyRodrigueFunctions.sh
 # args/hdr
 # ------------------------------------------------------------------------------
 parse_args "$@"
-req_arg_list=(study sub ses) # can be edited
-check_req_args ${req_arg_list[@]}
+req_args=(study sub ses) # can be edited
+check_req_args ${req_args[@]}
 print_header
 set -e
 
