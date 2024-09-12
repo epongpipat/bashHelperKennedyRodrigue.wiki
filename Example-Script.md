@@ -58,6 +58,13 @@ print_footer
 ```
 
 # usage
+
+## via bash
 ```
 bash template.sh --study <study> --sub <sub> --ses <ses>
+```
+
+## via SLURM
+```
+sbatch template.sh --study <study> --sub <sub> --ses <ses>
 ```
