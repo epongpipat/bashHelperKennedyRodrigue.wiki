@@ -12,8 +12,8 @@ module load bashHelperKennedyRodrigue
 ## Main
 - bashHelperKennedyRodrigueFunctions.sh
 - eval_cmd
-- flex_uber
-- flex_wrapper
+- [flex_uber](https://github.com/epongpipat/bashHelperKennedyRodrigue/wiki/flex_uber)
+- [flex_wrapper](https://github.com/epongpipat/bashHelperKennedyRodrigue/wiki/flex_wrapper)
 
 ## Paths
 - get_code_dir
