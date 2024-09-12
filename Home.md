@@ -11,7 +11,7 @@ module load bashHelperKennedyRodrigue
 
 ## Main
 - bashHelperKennedyRodrigueFunctions.sh
-- eval_cmd
+- [eval_cmd](https://github.com/epongpipat/bashHelperKennedyRodrigue/wiki/eval_cmd)
 - [flex_uber](https://github.com/epongpipat/bashHelperKennedyRodrigue/wiki/flex_uber)
 - [flex_wrapper](https://github.com/epongpipat/bashHelperKennedyRodrigue/wiki/flex_wrapper)
 
