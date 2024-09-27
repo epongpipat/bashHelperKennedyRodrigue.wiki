@@ -68,3 +68,20 @@ bash template.sh --study <study> --sub <sub> --ses <ses>
 ```
 sbatch template.sh --study <study> --sub <sub> --ses <ses>
 ```
+
+# arguments
+| args      | aliases                        | description                                | options          | default |
+|-----------|--------------------------------|--------------------------------------------|------------------|---------|
+| study     | ${study}, ${study_uc}          | study label, study label (uppercase)       |                  |         |
+| sub       | ${sub}                         | subject label                              |                  |         |
+| ses       | ${ses}, ${wave}                | session label, (zero-padded) session label |                  |         |
+| scan      | ${scan}                        | scan label                                 |                  |         |
+| task      | ${task}                        | task label                                 |                  |         |
+| run       | ${run}                         | run label                                  |                  |         |
+| hemi      | ${hemi}                        | hemi label                                 | L or R           |         |
+| desc      | ${desc}                        | desc label                                 |                  |         |
+| airc_id   | ${airc_id}, ${airc_id_number}  | airc id label, airc id label (number only) |                  |         |
+| data_ref  | ${data_ref}                    | data reference label                       |                  |         |
+| date      | ${date}                        | date label                                 | format: YYYYMMDD |         |
+| overwrite | ${overwrite}                   | overwrite option                           | 0 or 1           | 0       |
+| print     | ${print}                       | print option                               | 0 or 1           | 0       |
