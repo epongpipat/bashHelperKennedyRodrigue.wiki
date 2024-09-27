@@ -73,7 +73,7 @@ sbatch template.sh --study <study> --sub <sub> --ses <ses>
 |-----------|---------------------------------|----------------------------------------------|------------------|---------|
 | study     | ${study}<br>${study_uc}         | study label<br>study label (uppercase)       |                  |         |
 | sub       | ${sub}                          | subject label                                |                  |         |
-| ses       | ${ses}<br>${wave}               | session label (zero-padded)<br>session label |                  |         |
+| ses       | ${ses}<br>${wave}               | session label (if numeric, zero-padded; if character, as is)<br>session label (integer) |                  |         |
 | scan      | ${scan}                         | scan label                                   |                  |         |
 | task      | ${task}                         | task label                                   |                  |         |
 | run       | ${run}                          | run label                                    |                  |         |
