@@ -78,7 +78,7 @@ sbatch template.sh --study <study> --sub <sub> --ses <ses>
 | scan      | ${scan}                         | scan label                                   |                  |         |
 | task      | ${task}                         | task label                                   |                  |         |
 | run       | ${run}                          | run label                                    |                  |         |
-| hemi      | ${hemi}                         | hemi label                                   | L or R           |         |
+| hemi      | ${hemi}<br>${hemisphere}<br>${Hemisphere}<br>${hemi_alt}<br>${hemi_opposite} | hemi label (L, R)<br>hemi label (left, right)<br>hemi label (Left, Right)<br>hemi label (lh, rh)<br>hemi label opposite (R, L) | L or R           |         |
 | desc      | ${desc}                         | desc label                                   |                  |         |
 | airc_id   | ${airc_id}<br>${airc_id_number} | airc id label<br>airc id label (number only) |                  |         |
 | data_ref  | ${data_ref}                     | data reference label                         |                  |         |
