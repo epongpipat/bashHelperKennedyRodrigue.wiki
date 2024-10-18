@@ -19,7 +19,7 @@ filename: `/path/to/scripts.txt`
 ```
 Note: Please make sure to follow the [template](https://github.com/epongpipat/bashHelperKennedyRodrigue/wiki/Example-Script#templatesh)
 
-2. Add the path `/path/to/scripts.txt` to the end of `${root_dir}/software/scripts/eep170030/scripts.txt`
+2. Add the path `/path/to/scripts.txt` to the end of `${root_dir}/software/scripts/eep170030/script_sets.txt`
 
 Your pipeline should now show in the script sets option.
 
