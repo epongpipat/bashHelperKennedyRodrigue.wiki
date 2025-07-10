@@ -33,4 +33,5 @@ module load bashHelperKennedyRodrigue
 - error_msg
 - get_cluster_name
 - get_duration
+- srun-prompt
 - warning_msg
